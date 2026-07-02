@@ -1,0 +1,18 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "charTower"
+version = "0.1.0"
+description = "字符版杀戮尖塔"
+requires-python = ">=3.10"
+dependencies = [
+    "customtkinter>=5.2.0",
+]
+
+[project.scripts]
+charTower = "charTower.main:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/charTower"]
